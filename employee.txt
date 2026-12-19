@@ -1,0 +1,11 @@
+Emp_ID,Name,Salary,Department
+E101,Aarav Sharma,45000,IT
+E102,Ananya Verma,52000,HR
+E103,Rohan Gupta,38000,Sales
+E104,Priya Singh,60000,Finance
+E105,Kabir Yadav,41000,Marketing
+E106,Diya Mishra,55000,IT
+E107,Arjun Tiwari,47000,Operations
+E108,Sneha Patel,49000,HR
+E109,Vikram Joshi,36000,Sales
+E110,Meera Nair,65000,Finance

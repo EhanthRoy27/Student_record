@@ -1,0 +1,5 @@
+id,name,category,price,stock,status
+101,Pen,Stationery,10,50,Available
+102,Notebook,Stationery,45,0,Out of Stock
+103,Headphones,Electronics,719.1,12,Available
+104,Charger,Electronics,449.1,3,Low Stock

@@ -1,0 +1,5 @@
+id,name,category,price,stock
+101,Pen,Stationery,10,50
+102,Notebook,Stationery,45,0
+103,Headphones,Electronics,799,12
+104,Charger,Electronics,499,3
